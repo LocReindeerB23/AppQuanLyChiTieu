@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180521346588",
+    "project_id": "qltaichinh-b9a03",
+    "storage_bucket": "qltaichinh-b9a03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180521346588:android:9464f782bf54e5faa6a1d9",
+        "android_client_info": {
+          "package_name": "com.example.apptaichinh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxBYhEY9KsmS-0Y4MbWs5VFqm4BlXqBmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
